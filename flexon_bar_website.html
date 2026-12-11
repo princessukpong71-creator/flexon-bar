@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17130f">
+  <meta name="description" content="Discover barbecue, grills and sauced croaker fish at Flexon Bar, Port Harcourt. Call to ask about today's menu or make an enquiry.">
+  <title>Flexon Bar | Barbecue & Grills in Port Harcourt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#17130f;--cream:#f7f1e8;--paper:#fffaf3;--orange:#e66a2c;--gold:#e8b65b;--muted:#776d62}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none}.topbar{background:var(--ink);color:#f9eee0;text-align:center;padding:10px 16px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+    header{display:flex;align-items:center;justify-content:space-between;padding:20px 7%;background:var(--paper);position:sticky;top:0;z-index:5;box-shadow:0 2px 16px #21170d0d}
+    .brand{font-family:"Playfair Display",serif;font-size:25px;font-weight:800;letter-spacing:.02em}.brand span{color:var(--orange)}
+    nav{display:flex;gap:28px;font-size:13px;font-weight:700}nav a:hover{color:var(--orange)}
+    .button{display:inline-flex;align-items:center;justify-content:center;background:var(--orange);color:white;padding:14px 21px;border-radius:3px;font-size:13px;font-weight:700;letter-spacing:.04em;transition:.2s}
+    .button:hover{background:#c94f18;transform:translateY(-2px)}.button.dark{background:var(--ink)}.button.outline{background:transparent;border:1px solid #ffffff88}
+    .hero{min-height:630px;display:grid;grid-template-columns:1fr 1fr;background:var(--ink);color:white}
+    .hero-copy{padding:95px 8% 80px 14%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+    .eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+    h1,h2,h3{font-family:"Playfair Display",serif}h1{font-size:clamp(48px,6vw,78px);line-height:1.02;margin:22px 0}
+    .hero-copy p{max-width:440px;color:#d6c9b9;line-height:1.8;font-size:15px;margin:0 0 30px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero-image{min-height:500px;background:linear-gradient(90deg,#17130f33,transparent),url("https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=85") center/cover}
+    .rating{margin-top:34px;color:#e9d9c4;font-size:13px}.rating strong{color:var(--gold);font-size:18px;margin-right:8px}
+    .intro{padding:85px 8%;display:grid;grid-template-columns:1fr 1.2fr;gap:9%;align-items:center}
+    .intro h2,.section-heading h2{font-size:clamp(34px,4vw,49px);line-height:1.1;margin:13px 0 18px}
+    .intro p{color:var(--muted);line-height:1.9;font-size:15px}.intro-note{border-left:3px solid var(--orange);padding-left:20px;margin-top:25px;color:#4c4035;font-weight:600}
+    .feature{background:var(--paper);padding:82px 8%}.section-heading{text-align:center;max-width:650px;margin:0 auto 42px}.section-heading p{color:var(--muted);line-height:1.7}
+    .food-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.food-card{background:white;box-shadow:0 10px 35px #24170b0b}.food-card img{width:100%;height:235px;object-fit:cover;display:block}.food-card div{padding:23px}.food-card h3{font-size:23px;margin:0 0 9px}.food-card p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}
+    .menu-callout{margin:36px auto 0;text-align:center;color:var(--muted);font-size:13px}
+    .visit{display:grid;grid-template-columns:1fr 1fr;background:var(--ink);color:white}.visit-photo{min-height:460px;background:url("https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1200&q=85") center/cover}.visit-copy{padding:75px 12%;display:flex;flex-direction:column;justify-content:center}.visit-copy h2{font-size:44px;line-height:1.1;margin:15px 0}.visit-copy p{color:#d6c9b9;line-height:1.8;font-size:14px}.details{margin:20px 0 28px;display:grid;gap:14px}.detail{display:flex;gap:13px;align-items:flex-start;color:#e8ded2;font-size:13px;line-height:1.6}.detail b{color:var(--gold);min-width:76px}
+    footer{padding:28px 7%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#100d0a;color:#cfc2b4;font-size:12px}.footer-brand{font-family:"Playfair Display",serif;font-size:20px;color:white}
+    .whatsapp{position:fixed;right:20px;bottom:20px;z-index:6;background:#198754;color:white;padding:14px 18px;border-radius:40px;font-size:13px;font-weight:700;box-shadow:0 8px 24px #0003}
+    @media(max-width:800px){header{padding:17px 5%}nav{gap:13px;font-size:11px}.header-cta{display:none}.hero{grid-template-columns:1fr}.hero-copy{padding:75px 8% 65px}.hero-image{min-height:330px;grid-row:1}.intro{grid-template-columns:1fr;gap:15px;padding:65px 8%}.food-grid{grid-template-columns:1fr 1fr}.visit{grid-template-columns:1fr}.visit-photo{min-height:300px}.visit-copy{padding:60px 8%}}
+    @media(max-width:520px){nav{gap:10px}nav a{font-size:10px}.brand{font-size:21px}.food-grid{grid-template-columns:1fr}.food-card img{height:230px}.hero{min-height:0}.hero-image{min-height:260px}h1{font-size:53px}.whatsapp{right:12px;bottom:12px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">Good food. Great grills. Port Harcourt.</div>
+  <header>
+    <a class="brand" href="#">FLEXON<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#specialties">Our food</a><a href="#visit">Find us</a></nav>
+    <a class="button header-cta" href="tel:09136552189">Call to enquire</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">Barbecue · Grills · Good times</div>
+        <h1>Fire up<br>your appetite.</h1>
+        <p>Make room for bold flavours and good company at Flexon Bar. Drop by in Port Harcourt and ask about our grill selection.</p>
+        <div class="hero-actions">
+          <a class="button" href="tel:09136552189">Call 0913 655 2189</a>
+          <a class="button outline" href="#visit">Find our location</a>
+        </div>
+        <div class="rating"><strong>★ 4.6 / 5</strong> Based on 88 customer reviews</div>
+      </div>
+      <div class="hero-image" role="img" aria-label="Barbecue grill food"></div>
+    </section>
+
+    <section class="intro" id="about">
+      <div>
+        <div class="eyebrow">Welcome to Flexon Bar</div>
+        <h2>Good food brings everyone together.</h2>
+      </div>
+      <div>
+        <p>Looking for barbecue and grills in Port Harcourt? Flexon Bar is located along the Port Harcourt–Aba Expressway in Mgbuesilara. Come through for a relaxed food outing, and contact the team to ask about the menu and today's availability.</p>
+        <div class="intro-note">A customer favourite featured on our listing: sauced croaker fish with fried plantain.</div>
+      </div>
+    </section>
+
+    <section class="feature" id="specialties">
+      <div class="section-heading">
+        <div class="eyebrow">Made for food lovers</div>
+        <h2>Bring your appetite.</h2>
+        <p>Explore the kind of food moments to look forward to. For current dishes, prices and availability, please contact Flexon Bar directly.</p>
+      </div>
+      <div class="food-grid">
+        <article class="food-card">
+          <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=900&q=80" alt="Grilled seafood dish" loading="lazy">
+          <div><h3>Seafood favourites</h3><p>Ask about the sauced croaker fish featured by customers.</p></div>
+        </article>
+        <article class="food-card">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="Barbecue meat on a serving board" loading="lazy">
+          <div><h3>Barbecue & grills</h3><p>Get in touch to find out what is coming fresh off the grill.</p></div>
+        </article>
+        <article class="food-card">
+          <img src="https://images.unsplash.com/photo-1529059997568-3d847b1154f0?auto=format&fit=crop&w=900&q=80" alt="Fried plantain side dish" loading="lazy">
+          <div><h3>Perfect sides</h3><p>Ask the team about sides and today's available combinations.</p></div>
+        </article>
+      </div>
+      <div class="menu-callout">Menu and prices may change. Call ahead for the latest information.</div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="visit-photo" role="img" aria-label="Restaurant grill dining atmosphere"></div>
+      <div class="visit-copy">
+        <div class="eyebrow">Come find us</div>
+        <h2>Your next food stop is here.</h2>
+        <p>Visit Flexon Bar in Mgbuesilara, Port Harcourt. The business listing currently shows the bar as open 24 hours; call to confirm before travelling.</p>
+        <div class="details">
+          <div class="detail"><b>Address</b><span>112 Port Harcourt–Aba Expressway, near Eco Bank, beside Royal Diamond Hotel, Mgbuesilara, Port Harcourt, Rivers State.</span></div>
+          <div class="detail"><b>Phone</b><span><a href="tel:09136552189">0913 655 2189</a></span></div>
+          <div class="detail"><b>Hours</b><span>Listed as open 24 hours. Please confirm by phone.</span></div>
+          <div class="detail"><b>Rating</b><span>4.6 out of 5 · 88 reviews (provided listing)</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="button" href="tel:09136552189">Call the restaurant</a>
+          <a class="button outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Flexon+Bar+112+Port+Harcourt+Aba+Expressway+Mgbuesilara+Port+Harcourt">Get directions</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><div class="footer-brand">FLEXON BAR</div><div>Barbecue, grills & good times in Port Harcourt.</div></div>
+    <div>© <span id="year"></span> Flexon Bar. All rights reserved.</div>
+  </footer>
+  <a class="whatsapp" href="https://wa.me/2349136552189?text=Hello%20Flexon%20Bar%2C%20please%20can%20I%20ask%20about%20your%20menu%3F" target="_blank" rel="noopener">WhatsApp us</a>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
